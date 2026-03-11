@@ -72,7 +72,7 @@ header div  p {
     justify-content: center;
         
 }
-#servicos .servicos {
+#servicos .servicos_2 {
     width: 1000px;
     height: 450px;
     display: flex;
@@ -120,12 +120,12 @@ header div  p {
     font-weight: bolder;
 
 }
-#como_trabalhamos .como_trabalhamos {
+#como_trabalhamos .como_trabalhamos_2 {
     display: flex;
     justify-content: center;
 }
 
-.como_trabalhamos div {
+.como_trabalhamos_2 div {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -134,7 +134,7 @@ header div  p {
     
     
 }
-.como_trabalhamos .classificacao {
+.como_trabalhamos_2 .classificacao {
     background-color: #155DFC;
     border-radius: 50%;
     height: 50px;
