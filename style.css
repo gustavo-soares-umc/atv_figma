@@ -1,0 +1,231 @@
+@charset "UTF-8";
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    margin: 19px;
+    justify-content: space-around;
+}
+
+nav div  {
+    display: flex;
+}
+
+nav div p {
+    padding: 0px 20px;
+    font-size: 110%;
+}
+
+nav a {
+    text-decoration: none;
+}
+nav .home{
+    color: #155DFC;
+    
+}
+nav .servicos{
+    color: rgba(71, 71, 71, 0.884);
+}
+nav .servicos:hover{
+    color: black;
+}
+
+
+header{
+  background-color:#155DFC; 
+  color: white;
+  padding: 64px;
+  display: flex;
+  justify-content: center;
+}
+
+header div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+}
+header div  h1 {
+    font-size: 350%;
+   margin-bottom: 20px;
+   display: flex;
+   justify-content: center;
+}
+
+header div  p {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    font-size:130%;
+}
+
+.c_servicos{
+    background-color: white;
+    color: #155DFC;
+    border-radius: 5px;
+    padding: 10px;
+    width:250px;
+    display: flex;
+    justify-content: space-around;
+}
+
+ header a   {
+text-decoration: none;
+}
+header .c_servicos:hover {
+    background-color:rgba(219, 219, 219, 0.884);
+}
+
+section, #resultados{
+    background-color:#F9FAFB ;
+    display: flex;
+    justify-content: center;
+}
+
+section div {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin: 60px 0px;
+    box-shadow: 0px 0px 1px rgb(51, 51, 51);
+    height: 230px;
+    max-width: 1000px;
+}
+
+ .sub_titulo {
+    font-size: 200%;
+    padding: 15px;
+}
+
+.sub_txt {
+    font-size: 120%;
+    text-align: center;
+    margin: 20px 80px;
+    line-height: 1.5;
+     color: rgba(71, 71, 71, 0.884); 
+}
+
+
+#diferenciais {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: white;
+    margin: 60px 0px;
+    
+}
+
+
+#diferenciais > h2 {
+display:block;
+width: 100%;
+text-align: center;
+
+}
+
+#diferenciais img {
+    height: 50px;
+    width: 50px;
+    
+    padding-bottom: 30px;
+}
+.diferenciais {
+display: flex;
+flex-direction: row;
+width: 100%;
+height: 200px;
+box-shadow: none;
+}
+
+.diferenciais div {
+    width:300px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    box-shadow: none;
+}
+.diferenciais .sub_txt_2 {
+    height: 140px;
+    width: 200px;
+}
+.sub__titulo {
+    font-size: 110%;
+    font-weight: bold;
+    height: 20px;
+}
+.sub_txt_2{
+    font-size: 100%;
+    text-align:  center;
+    margin: 20px 80px;
+    line-height: 1.5;
+    color: rgba(71, 71, 71, 0.884);  
+}
+
+
+
+ .resultados {
+    max-width: 1000px;
+    margin: 60px 0px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    border-radius: 10px;
+    color: rgb(255, 255, 255);
+    height: 150px;
+    background-color: #155DFC;
+ }
+.resultados div {
+   width: 200px;
+   box-shadow: none;
+   border-radius: none;
+   background-color: #155DFC;
+   height: 50px;
+   display: flex;
+   align-items: center;
+   justify-content: flex-start;
+   padding: 30px;
+}
+
+.resultados  div p {
+    font-weight: bold;
+    font-size: 200%;
+    height: 50px;
+}
+
+#resultados div .sub_txt_2 {
+    color: rgba(255, 255, 255, 0.863);
+    font-size: 100%;
+    padding-bottom: 40px;
+    height: 10px;
+    margin: 0px;
+}
+
+footer{
+    padding: 20px;
+    text-align: center;
+    box-shadow: -1px -1px 0px rgba(0, 0, 0, 0.178);
+}
+
+footer .sub_txt_2{
+    height: 5px;
+}
+
+footer a {
+    text-decoration: none;
+    color: rgba(71, 71, 71, 0.884); 
+
+}
+
+footer a:hover{
+    color: black;
+    font-weight: bold;
+}

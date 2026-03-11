@@ -1,0 +1,239 @@
+@charset "UTF-8";
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    margin: 19px;
+    justify-content: space-around;
+}
+
+nav div  {
+    display: flex;
+}
+
+nav div p {
+    padding: 0px 20px;
+    font-size: 110%;
+}
+
+nav a {
+    text-decoration: none;
+}
+nav .home{
+    
+    color: rgba(71, 71, 71, 0.884);
+    
+}
+nav .txt_servicos{
+  color: #155DFC;
+}
+nav .home:hover{
+    color: black;
+}
+
+header{
+  background-color:#155DFC; 
+  color: white;
+  padding: 64px;
+  display: flex;
+  justify-content: center;
+}
+
+header div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+}
+header div  h1 {
+    font-size: 350%;
+   margin-bottom: 20px;
+   display: flex;
+   justify-content: center;
+}
+
+header div  p {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    font-size:130%;
+}
+
+#servicos {
+    background-color: #F9FAFB ;
+    padding: 60px 0px;
+    display: flex;
+    justify-content: center;
+        
+}
+#servicos .servicos {
+    width: 1000px;
+    height: 450px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#servicos .sub_servico {
+    width: 450px;
+    height: 200px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.137);
+    
+}
+
+.sub_servico div  img {
+    height: 50px;
+    width: 50px;
+    padding-top: 10px;
+    
+}
+.sub_servico div{
+    padding: 10px 30px;
+}
+
+.sub_servico h3 {
+    padding: 10px 0px;
+    font-weight: bold;
+    font-size: 140%;
+}
+.sub_txt {
+    font-size: 100%;
+    line-height: 1.5;
+     color: rgba(71, 71, 71, 0.884); 
+}
+
+#como_trabalhamos {
+    margin: 60px 0px;
+}
+#como_trabalhamos h2{
+    text-align: center;
+    padding-bottom: 30px; ;
+    font-size: 200%;
+    font-weight: bolder;
+
+}
+#como_trabalhamos .como_trabalhamos {
+    display: flex;
+    justify-content: center;
+}
+
+.como_trabalhamos div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 250px;
+    align-items: center;
+    
+    
+}
+.como_trabalhamos .classificacao {
+    background-color: #155DFC;
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    color: white;
+    font-size: x-large;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+    
+}
+
+
+.sub_txt_2 {
+    font-size: 120%;
+    font-weight: bold;
+    padding-bottom: 10px;
+}
+
+.sub_txt_3 {
+     color: rgba(71, 71, 71, 0.884);
+     font-size: 90%;
+}
+
+#trabalhar_juntos{
+  color: white;
+  padding: 64px;
+  display: flex;
+  justify-content: center;
+  background-color: #F9FAFB;
+  
+}
+
+#trabalhar_juntos div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    min-width: 1000px;
+    background-color: #155DFC;
+    padding: 30px;
+   
+}
+#trabalhar_juntos div  h2{
+    font-size: 200%;
+   margin-bottom: 20px;
+   display: flex;
+   justify-content: center;
+   font-weight: bolder;
+}
+
+#trabalhar_juntos div  p {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    font-size:130%;
+    color: white;
+    
+}
+
+#trabalhar_juntos a {
+    text-decoration: none;
+    height: 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+#trabalhar_juntos a:hover{
+    background-color: #F9FAFB;
+}
+#trabalhar_juntos a p {
+    background-color: white;
+    color: #155DFC;
+    border-radius: 10px;
+    padding: 10px;
+    width: 200px;
+    font-size: 120%;
+    
+    
+}
+
+footer{
+    padding: 40px;
+    text-align: center;
+    box-shadow: -1px -1px 0px rgba(0, 0, 0, 0.178);
+}
+
+footer p{
+    height: 5px;
+    color: rgba(71, 71, 71, 0.884);
+    
+}
+footer a  {
+    text-decoration: none;
+    color: rgba(71, 71, 71, 0.884);
+}
+footer a:hover{
+    color: black;
+    font-weight: bold;
+}
